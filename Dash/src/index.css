@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@keyframes flash-up { from { background-color: rgba(22,163,74,.25); } to { background-color: transparent; } }
+@keyframes flash-down { from { background-color: rgba(220,38,38,.25); } to { background-color: transparent; } }
+.flash-up { animation: flash-up .9s ease-out; }
+.flash-down { animation: flash-down .9s ease-out; }
+
+body { background: #f8fafc; color: #1f2937; }
